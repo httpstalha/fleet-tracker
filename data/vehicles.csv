@@ -1,0 +1,7 @@
+id,vehicle_type,fuel_type,tank_capacity_l,expected_km_per_l_min,expected_km_per_l_max,odometer_km,primary_driver
+VAN-01,delivery_van,petrol,45.0,7.8,10.6,184200.0,Ahmed Raza
+VAN-02,school_van,diesel,50.0,7.1,9.7,231500.0,Bilal Hussain
+RIK-01,rickshaw,petrol,12.0,21.2,28.7,96300.0,Usman Tariq
+CAR-01,car,petrol,40.0,12.3,16.7,142800.0,Hassan Ali
+PIK-01,pickup,diesel,55.0,9.3,12.6,205400.0,Imran Shahid
+VAN-03,delivery_van,petrol,45.0,8.3,11.3,167900.0,Ahmed Raza
